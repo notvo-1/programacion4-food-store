@@ -16,7 +16,19 @@ Aplicación web para un negocio de comidas: backend con FastAPI + SQLModel + Pos
 
 ## Backend
 
-Crear la base de datos vacía:
+Crear la base de datos vacía. En Linux (Fedora, Ubuntu, Debian y similares):
+
+```
+sudo -u postgres psql -c "CREATE DATABASE foodstore_db;"
+```
+
+En Windows, desde la terminal de PostgreSQL (SQL Shell) o con `psql` en el PATH:
+
+```
+psql -U postgres -c "CREATE DATABASE foodstore_db;"
+```
+
+En macOS con Homebrew:
 
 ```
 createdb foodstore_db
