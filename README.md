@@ -4,8 +4,8 @@ Trabajo Práctico Integrador de Programación IV (UTN, Tecnicatura Universitaria
 Aplicación web para un negocio de comidas: backend con FastAPI + SQLModel + PostgreSQL y frontend con React + TypeScript.
 
 - Alumno: Matías Orellana
-- Repositorio: REEMPLAZAR_POR_LA_URL_DEL_REPOSITORIO_DE_GITHUB
-- Video de demostración: REEMPLAZAR_POR_EL_LINK_PUBLICO_DEL_VIDEO
+- Repositorio: https://github.com/notvo-1/programacion4-food-store
+- Video: https://youtu.be/SjjR3tPnDY8
 
 ## Requisitos
 
